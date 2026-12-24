@@ -31,6 +31,8 @@ final class Client
     public const MODEL_QWEN4_35B = 'qwen/qwen4-35b-a3b-uncensored';
     public const MODEL_GLM_53_FLASH = 'zai-org/glm-5.3-flash-uncensored';
     public const MODEL_GLM_53 = 'zai-org/glm-5.3-uncensored';
+    /** Text and image input; slower output than GLM-5.3. */
+    public const MODEL_GLM_54 = 'zai-org/glm-5.4-uncensored';
     public const MODEL_KIMI_K31_PRO = 'moonshotai/kimi-k3.1-pro-uncensored';
     public const MODEL_AUTO = 'bf16/auto';
 
@@ -92,7 +94,7 @@ final class Client
 
         $headers = [
             'Accept: application/json',
-            'User-Agent: bf16-php/0.1.0',
+            'User-Agent: bf16-php/0.1.2',
         ];
         if ($this->apiKey !== null && $this->apiKey !== '') {
             $headers[] = 'Authorization: Bearer ' . $this->apiKey;
